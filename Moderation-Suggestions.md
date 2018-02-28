@@ -44,6 +44,7 @@ There are a number of ideas for how we could accomplish this. With THO's guidanc
    * Parse and store the number encoded in the barcode (phone camera, or uploaded photo)
    * If necessary in the case of a problem user, THO could work with Holland America to identify the person who corresponds to the barcode
    * Based on the 2017 barcodes, there is a pattern to the numbers. We would validate that the scanned barcode matches the pattern. May require updating ship-board if the pattern or numbers change from year-to-year
+   * Could be easy for sophisticated users (such as everyone who goes on the JoCo cruise) to fake out the system.
 1. Some sort of pre-generated user list
    * Would require THO to create/upload a listing of users, or some sort of identifying info that can be validated against
    * Probably not going to happen, given THO's reluctance to share anything that can be used to determine cruiser personal info and/or booking counts
