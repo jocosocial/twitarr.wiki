@@ -11,4 +11,9 @@ There are two main issues:
   * If necessary, the users who made reported post(s) can be warned by the moderator, or banned.
 * Grant users the ability to block/ignore other users. The blocked user's posts in the tweet stream, forums, and seamail will no longer be visible to the blocking user.
 
+#### Who Are The Moderators?
+
+* Volunteers (maybe Helper Monkeys)
+  * Volunteer moderators will require multiple "votes" to unhide a post or thread
+
 ### How to Validate Accounts/Users
