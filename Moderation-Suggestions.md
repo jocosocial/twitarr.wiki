@@ -31,3 +31,19 @@ The overall goal is to be able to deescalate/hide reasonable conversations that 
   * People who built the system and work closely with The Home Office in its operation
 
 ### How to Validate Accounts/Users
+
+There are a number of ideas for how we could accomplish this. With THO's guidance, we will decide on one (or a combination of a few) to implement.
+
+1. Simple collection of user information during account registration
+   * Full name, stateroom number. Required, stored on the account, only visible if the user explicitly makes it visible.
+   * The least secure option - users could enter whatever they want, no real way to validate
+1. Print and distribute twitarr registration codes
+   * These could be handed out at the same time as ship cards, or distributed in swag bags
+   * Doesn't provide a way to positively identify a user, but could help prevent banned users from re-creating accounts
+1. Scan the barcode on the user's ship card
+   * Parse and store the number encoded in the barcode (phone camera, or uploaded photo)
+   * If necessary in the case of a problem user, THO could work with Holland America to identify the person who corresponds to the barcode
+   * Based on the 2017 barcodes, there is a pattern to the numbers. We would validate that the scanned barcode matches the pattern. May require updating ship-board if the pattern or numbers change from year-to-year
+1. Some sort of pre-generated user list
+   * Would require THO to create/upload a listing of users, or some sort of identifying info that can be validated against
+   * Probably not going to happen, given THO's reluctance to share anything that can be used to determine cruiser personal info and/or booking counts
