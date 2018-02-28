@@ -5,8 +5,8 @@ There are two main issues:
 ### How to Moderate Posts
 
 * Allow tweets/forums to be reported. Reported messages are added to a moderation queue. From there, moderators can take appropriate action.
-** Potentially, after some defined number of posts, the reported tweet/forum post is automatically hidden from the timeline/forum. Additionally, if multiple tweets or forum posts in the same thread are reported, hide the entire thread. Then, from the moderation queue, moderators can decide if the post(s) in question are actually a violation, or if they are fine and can be reinstated.
-** If necessary, the users who made reported post(s) can be warned or banned.
+  * Potentially, after some defined number of posts, the reported tweet/forum post is automatically hidden from the timeline/forum. Additionally, if multiple tweets or forum posts in the same thread are reported, hide the entire thread. Then, from the moderation queue, moderators can decide if the post(s) in question are actually a violation, or if they are fine and can be reinstated.
+  * If necessary, the users who made reported post(s) can be warned or banned.
 * Grant users the ability to block/ignore other users. The blocked user's posts in the tweet stream, forums, and seamail will no longer be visible to the blocking user.
 
 ### How to Validate Accounts/Users
