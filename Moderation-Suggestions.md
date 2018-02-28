@@ -18,12 +18,16 @@ The overall goal is to be able to deescalate/hide reasonable conversations that 
 * When content has been flagged for review/is in the moderation queue, clicking into it will present a view of the content's context, along with a moderator discussion area. Volunteer moderators can discuss what actions (if any) should be taken regarding the content and the users.
   * The screen will indicate if the content has been reported enough to trigger an auto-hide threshold.
   * There could be vote buttons, to either permanently remove or reinstate the content. Volunteer moderators could require some configurable number to agree before either action is taken.
-  * Admin/THO moderators will be able to act unilaterally.
+  * THO/Admin moderators will be able to act unilaterally.
   * If the consensus is that a user should be permanently banned, moderators can escalate it. An Admin/THO-level moderator will make the final decision.
 
 #### Who Are The Moderators?
 
 * Volunteers (maybe Helper Monkeys)
   * Volunteer moderators may require multiple "votes" to unhide a post or thread
+* THO
+  * Anybody specified by The Home Office
+* Admins
+  * People who built the system and work closely with The Home Office in its operation
 
 ### How to Validate Accounts/Users
