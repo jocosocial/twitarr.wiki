@@ -1,6 +1,7 @@
-There are two main issues:
+There are three main issues:
 1. How to moderate posts
 1. How to validate accounts/users
+1. How to present it to users/educate users on acceptable behavior
 
 ### How to Moderate Posts
 
@@ -48,3 +49,5 @@ There are a number of ideas for how we could accomplish this. With THO's guidanc
 1. Some sort of pre-generated user list
    * Would require THO to create/upload a listing of users, or some sort of identifying info that can be validated against
    * Probably not going to happen, given THO's reluctance to share anything that can be used to determine cruiser personal info and/or booking counts
+
+### How to present it to users/educate users on acceptable behavior
