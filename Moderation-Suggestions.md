@@ -16,7 +16,7 @@ There are three main issues:
 
 The overall goal is to be able to deescalate/hide reasonable conversations that get out of hand (political discussions?), allow people to hide others who they do not want to interact with, and give moderators the ability to remove problem content and users from the platform altogether. 
 
-* Develop a set of moderator guidelines/policies. Get THO sign-off on the policies, distribute to all volunteer moderators (and THO/Admin moderators), ensure all moderators are trained and able to follow the guidelines.
+* Develop a set of moderator guidelines/policies. Get THO sign-off on the policies, distribute to all volunteer moderators (and THO/Admin moderators), ensure all moderators are trained on the moderation system and able to follow the guidelines.
 * Allow tweets and forum posts to be reported. Reported messages are added to a moderation queue. From there, moderators can take appropriate action.
   * Potentially, after some defined number of reports, the reported tweet/forum post is automatically hidden from the timeline/forum.
   * Additionally, if multiple tweets or forum posts in the same thread are reported, hide the entire thread.
