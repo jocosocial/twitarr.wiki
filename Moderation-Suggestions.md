@@ -51,3 +51,6 @@ There are a number of ideas for how we could accomplish this. With THO's guidanc
    * Probably not going to happen, given THO's reluctance to share anything that can be used to determine cruiser personal info and/or booking counts
 
 ### How to present it to users/educate users on acceptable behavior
+* On first launch of the CruiseMonkey app once on board, display a "welcome" pop-up that talks about the culture, links to the Code of Conduct text
+* During account registration, have a series of statements that users will agree to (and potentially checkboxes) - Keep them short, a high-level overview, so that users actually read them instead of skipping over
+* Allow admins/THO/moderators(?) to send warnings/guidance to users who make borderline or problematic posts - attempt to educate them/bring them back in line
