@@ -1,8 +1,3 @@
-There are three main issues:
-1. How to moderate posts
-1. How to validate accounts/users
-1. How to present it to users/educate users on acceptable behavior
-
 These are a few of our goals:
 1. Allow Twitarr to continue to exist as an enjoyable means of shipboard communication
 1. Prevent wack-a-mole situations, where banning a user allows them to create a new account in a way that we can't track
@@ -10,6 +5,11 @@ These are a few of our goals:
 1. Ensure account creation and system use remains easy enough for novice users
 1. Minimize the risk of "identity theft" - for example, people voluntarily giving an activation code to another person, or a nefarious person using the names/credentials of other people when creating accounts
 1. Allow parody accounts
+
+There are three main issues:
+1. How to moderate posts
+1. How to validate accounts/users
+1. How to present it to users/educate users on acceptable behavior
 
 ### Who Are The Moderators?
 
