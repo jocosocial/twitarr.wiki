@@ -5,8 +5,8 @@ There are three main issues:
 
 ### Who Are The Moderators?
 
-* Volunteers (maybe Helper Monkeys)
-  * Volunteer moderators may require multiple "votes" to unhide a post or thread
+* Volunteers (maybe a subset of Helper Monkeys who are interested in moderating/have moderation experience)
+  * Volunteer moderators may require multiple "votes" to unhide a post or thread, we can make the numbers configuratble
 * THO
   * Anybody specified by The Home Office
 * Admins
