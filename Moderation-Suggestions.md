@@ -13,6 +13,7 @@ The overall goal is to be able to deescalate/hide reasonable conversations that 
   * For example: 3 reports hides the tweet, 3 reports on 2 separate tweets hides the thread, 3 reports on 2 tweets by the same person hides the person. Numbers will be configurable in an admin console in case tweaks are needed throughout the cruise.
   * Then, from the moderation queue, moderators can decide if the post(s) in question are actually a violation (permanently removing the tweet or post, or potentially the entire thread), or if they are fine and can be reinstated. (QUESTION: Once an individual tweet/forum post is reinstated, should future reports on that individual tweet/forum post be ignored?)
   * If necessary, the users who made reported post(s) can be warned by the moderator, or banned.
+  * QUESTION: If a post is reported (once? multiple times?) should we send some sort of an automatic message to the user who made the post, to let them know that someone thinks they are out of line, and that their post will be reviewed by a moderator?
 * Grant users the ability to block/ignore other users. The blocked user's posts in the tweet stream, forums, and seamail will no longer be visible to the blocking user.
 * Madagascar Protocol (SHUT DOWN EVERYTHING): If for some reason there is a sudden flood of reports on multiple posts in the tweet stream from many users, automatically disable and hide the tweet stream until THO/Admin cleans it up and re-enables it. Similarly, if there is a sudden flood of reports on multiple forum threads from many users, automatically disable and hide the forums until a moderator cleans it up and re-enables it.
   * Report/time threshold will be configurable in the admin screens.
@@ -33,7 +34,7 @@ The overall goal is to be able to deescalate/hide reasonable conversations that 
 
 ### How to Validate Accounts/Users
 
-There are a number of ideas for how we could accomplish this. With THO's guidance, we will decide on one (or a combination of a few) to implement - or to discard entirely if THO does not want these in place. Our goals here are to allow THO to track serious Code of Conduct violations back to real people in case further action is needed, and to prevent banned users from creating new accounts for further trolling.
+There are a number of ideas for how we could accomplish this. With THO's guidance, we will decide on one (or a combination of a few) to implement - or discard entirely if THO does not want these in place. Our goals here are to allow THO to track serious Code of Conduct violations back to real people in case further action is needed, and to prevent banned users from creating new accounts for further trolling.
 
 1. Simple collection of user information during account registration
    * Full name, stateroom number. Required, stored on the account, only visible if the user explicitly makes it visible.
@@ -49,6 +50,9 @@ There are a number of ideas for how we could accomplish this. With THO's guidanc
 1. Some sort of pre-generated user list
    * Would require THO to create/upload a listing of users, or some sort of identifying info that can be validated against
    * Probably not going to happen, given THO's reluctance to share anything that can be used to determine cruiser personal info and/or booking counts
+1. Potentially shut off new user registration after some number of days
+1. Potentially create an account/profile system - One account per user, but can have multiple identities on the account. Useful for people who enjoy parody accounts (examples: Taco Bar, The Oosterdamned, Steve the Devourer, Cruise Director Erin)
+   * If one identity is banned, the entire account is banned. 
 
 ### How to present it to users/educate users on acceptable behavior
 * On first launch of the CruiseMonkey app once on board, display a "welcome" pop-up that talks about the culture, links to the Code of Conduct text
