@@ -33,7 +33,7 @@ The overall goal is to be able to deescalate/hide reasonable conversations that 
 
 ### How to Validate Accounts/Users
 
-There are a number of ideas for how we could accomplish this. With THO's guidance, we will decide on one (or a combination of a few) to implement.
+There are a number of ideas for how we could accomplish this. With THO's guidance, we will decide on one (or a combination of a few) to implement. Our goals here are to allow THO to track serious Code of Conduct violations back to real people in case further action is needed, and to prevent banned users from creating new accounts for further trolling.
 
 1. Simple collection of user information during account registration
    * Full name, stateroom number. Required, stored on the account, only visible if the user explicitly makes it visible.
