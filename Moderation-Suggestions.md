@@ -3,6 +3,13 @@ There are three main issues:
 1. How to validate accounts/users
 1. How to present it to users/educate users on acceptable behavior
 
+We would like to fulfill these goals:
+1. Prevent wack-a-mole situations, where banning a user allows them to create a new account in a way that we can't track
+1. Provide a way for THO to identify the person behind an account for Code of Conduct violations
+1. Ensure account creation and system use remains easy enough for novice users
+1. Minimize the risk of "identity theft" - for example, people voluntarily giving an activation code to another person, or a nefarious person using the names/credentials of other people when creating accounts
+1. Allow parody accounts to continue to exist
+
 ### Who Are The Moderators?
 
 * Volunteers (maybe a subset of Helper Monkeys who are interested in moderating/have moderation experience)
