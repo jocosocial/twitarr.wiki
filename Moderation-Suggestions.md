@@ -51,8 +51,11 @@ There are a number of ideas for how we could accomplish this. With THO's guidanc
    * Would require THO to create/upload a listing of users, or some sort of identifying info that can be validated against
    * Probably not going to happen, given THO's reluctance to share anything that can be used to determine cruiser personal info and/or booking counts
 1. Potentially shut off new user registration after some number of days
-1. Potentially create an account/profile system - One account per user, but can have multiple identities on the account. Useful for people who enjoy parody accounts (examples: Taco Bar, The Oosterdamned, Steve the Devourer, Cruise Director Erin)
-   * If one identity is banned, the entire account is banned. 
+1. Potentially create an account/profile system - One account per user, but can have multiple identities on the account.
+   * Each identity would be able to make its own posts and seamails
+   * There would be an easy mechanism for switching between identities on an account without having to log out/log in
+   * Useful for people who enjoy parody accounts (examples: Taco Bar, The Oosterdamned, Steve the Devourer, Cruise Director Erin)
+   * If one identity is banned, the entire account is banned
 
 ### How to present it to users/educate users on acceptable behavior
 * On first launch of the CruiseMonkey app once on board, display a "welcome" pop-up that talks about the culture, links to the Code of Conduct text
