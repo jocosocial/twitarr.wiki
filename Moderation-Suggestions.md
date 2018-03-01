@@ -3,10 +3,20 @@ There are three main issues:
 1. How to validate accounts/users
 1. How to present it to users/educate users on acceptable behavior
 
+### Who Are The Moderators?
+
+* Volunteers (maybe Helper Monkeys)
+  * Volunteer moderators may require multiple "votes" to unhide a post or thread
+* THO
+  * Anybody specified by The Home Office
+* Admins
+  * People who built the system and work closely with The Home Office in its operation
+
 ### How to Moderate Posts
 
 The overall goal is to be able to deescalate/hide reasonable conversations that get out of hand (political discussions?), allow people to hide others who they do not want to interact with, and give moderators the ability to remove problem content and users from the platform altogether. 
 
+* Develop a set of moderator guidelines/policies. Get THO sign-off on the policies, distribute to all volunteer moderators (and THO/Admin moderators), ensure all moderators are trained and able to follow the guidelines.
 * Allow tweets and forum posts to be reported. Reported messages are added to a moderation queue. From there, moderators can take appropriate action.
   * Potentially, after some defined number of reports, the reported tweet/forum post is automatically hidden from the timeline/forum.
   * Additionally, if multiple tweets or forum posts in the same thread are reported, hide the entire thread.
@@ -22,15 +32,7 @@ The overall goal is to be able to deescalate/hide reasonable conversations that 
   * There could be vote buttons, to either permanently remove or reinstate the content. Volunteer moderators could require some configurable number to agree before either action is taken.
   * THO/Admin moderators will be able to act unilaterally.
   * If the consensus is that a user should be permanently banned, moderators can escalate it. An Admin/THO-level moderator will make the final decision.
-
-#### Who Are The Moderators?
-
-* Volunteers (maybe Helper Monkeys)
-  * Volunteer moderators may require multiple "votes" to unhide a post or thread
-* THO
-  * Anybody specified by The Home Office
-* Admins
-  * People who built the system and work closely with The Home Office in its operation
+  * Ideally, banning a user is a last resort. It's for egregious violations, or for users who do not improve their behavior after being warned.
 
 ### How to Validate Accounts/Users
 
