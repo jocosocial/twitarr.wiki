@@ -1,3 +1,5 @@
+# Ideas
+
 These are a few of our goals:
 1. Allow Twitarr to continue to exist as an enjoyable means of shipboard communication
 1. Prevent whack-a-mole situations, where banning a user allows them to create a new account in a way that we can't track
@@ -71,3 +73,17 @@ There are a number of ideas for how we could accomplish this. With THO's guidanc
 * On first launch of the CruiseMonkey app once on board, display a "welcome" pop-up that talks about the culture, links to the Code of Conduct text
 * During account registration, have a series of statements that users will agree to (and potentially checkboxes) - Keep them short, a high-level overview, so that users actually read them instead of skipping over
 * Allow admins/THO/moderators(?) to send warnings/guidance to users who make borderline or problematic posts - attempt to educate them/bring them back in line
+
+# Concrete proposals
+
+## The "Chiron Beta Prime" proposal.
+
+THO provides Twitarr with a trained bloom filter that allows name+date-of-birth information to be validated.
+
+Twitarr allows anyone to create accounts but every account, to be created, must have a name and date-of-birth given that the bloom filter says is valid. The name and date of birth are hashed and stored with the account, but otherwise not stored, so Twitarr cannot map accounts to names or dates of birth.
+
+If an account needs to be banned due to code-of-conduct violations, it, and any other accounts associated with that hash, are switched to read-only mode. Users cannot create accounts with a name+date-of-birth that matches a banned hash. The hash will be provided to THO on request; it can be compared by THO to all the known names+date-of-birth pairs that went into creating the bloom filter to determine the account holder's identity.
+
+Admins have the ability to delete posts on the main feed and on the forums.
+
+There is no moderation beyond the ability to delete posts and permanently disable accounts that violate the code of conduct. Behavior that violates the code of conduct is not tolerated and results in bans without additional discussion.
