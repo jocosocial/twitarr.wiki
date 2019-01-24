@@ -1,4 +1,4 @@
-This documentation is for the rest endpoints under /api/v2
+This documentation is for the REST endpoints under /api/v2
 
 ## Global Query Parameters
 * app=plain - If this is included in the query parameters, no HTML text formatting will be applied to marked_up_text. Returned text will be plain text instead. This is useful in any endpoint that returns stream post text, forum post text, or seamail text.
