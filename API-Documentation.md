@@ -1,5 +1,3 @@
-# Rest Documentation
-
 This documentation is for the rest endpoints under /api/v2
 
 ## Global Query Parameters
